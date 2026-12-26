@@ -1,2 +1,21 @@
 # orbit-studio-145
-Alan Vo | AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+AutoClip — local-first AI clipping & MCP server, zero subscriptions.
+
+One connection, one key, one clip.
+
+🤖 AI video clipping playback
+🔗 MCP server for tool integration
+📦 Homebrew cask (macOS)
+🖥 Windows x64 installer
+
+🐦 X: https://x.com/alanvoasi
+🌐 Website: https://alanvo.net
+
+
+Maintainer: Alan Vo <alanvo@gmail.com>
