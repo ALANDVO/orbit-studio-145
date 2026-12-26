@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "current_feature": "feat-001-fastapi-skeleton",
+  "features": [
+    {
+      "id": "feat-001-fastapi-skeleton",
+      "title": "FastAPI skeleton with MCP endpoint",
+      "status": "done",
+      "acceptance": [
+        "FastAPI app runs on http://localhost:8000",
+        "GET /health returns 200 with status",
+        "MCP /status endpoint returns JSON status"
+      ],
+      "implementation": ["server.py"],
+      "tests": ["test_server.py"]
+    }
+  ]
+}
