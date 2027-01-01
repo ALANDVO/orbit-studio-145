@@ -34,3 +34,18 @@ def test_root():
     data = response.json()
     assert data["name"] == "orbit-studio-145"
     assert data["version"] == "0.1.0"
+
+
+def test_mcp_capabilities():
+    """GET /capabilities returns supported MCP capabilities."""
+    response = client.get("/capabilities")
+    assert response.status_code == 200
+    data = response.json()
+    assert "capabilities" in data
+    assert data["service"] == "orbit-studio-145"
+    assert data["version"] == "0.1.0"
+    assert len(data["capabilities"]) > 0
+    # Verify known capability names are present
+    caps = data["capabilities"]
+    assert "clip_playback" in caps
+    assert "frame_analysis" in caps
